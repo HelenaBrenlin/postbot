@@ -80,23 +80,23 @@ export const bilibiliArticlePublisher = async (data) => {
           }, timeout);
         });
       };
-    
+
     const formElement = {
         editorIframe: '#edit-article-box iframe',
-        title: 'div.bre-title-input textarea',
+        title: 'div.video-title input',
         editor: 'div[contenteditable="true"]',
         imageUpload: 'div.bre-settings__coverbox__img__icon',
         imagePickerButtons: 'div.bre-modal button.bre-btn',
         imagePickerConfirmText: '确认',
-        publishButtons: 'div.b-read-editor__btns button.bre-btn',
+        publishButtons: 'div.submit-container span',
         saveDraftButtonText: '存草稿',
-        confirmButtonText: '提交文章',
+        confirmButtonText: '立即投稿',
     }
     
     const fromRule = {
         title: {
-            min: 2,
-            max: 30,
+            min: 4,
+            max: 80,
         }
     }
 
